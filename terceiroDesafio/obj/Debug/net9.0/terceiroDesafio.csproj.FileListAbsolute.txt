@@ -1,0 +1,14 @@
+C:\CSharp\terceiroDesafio\bin\Debug\net9.0\terceiroDesafio.exe
+C:\CSharp\terceiroDesafio\bin\Debug\net9.0\terceiroDesafio.deps.json
+C:\CSharp\terceiroDesafio\bin\Debug\net9.0\terceiroDesafio.runtimeconfig.json
+C:\CSharp\terceiroDesafio\bin\Debug\net9.0\terceiroDesafio.dll
+C:\CSharp\terceiroDesafio\bin\Debug\net9.0\terceiroDesafio.pdb
+C:\CSharp\terceiroDesafio\obj\Debug\net9.0\terceiroDesafio.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\terceiroDesafio\obj\Debug\net9.0\terceiroDesafio.AssemblyInfoInputs.cache
+C:\CSharp\terceiroDesafio\obj\Debug\net9.0\terceiroDesafio.AssemblyInfo.cs
+C:\CSharp\terceiroDesafio\obj\Debug\net9.0\terceiroDesafio.csproj.CoreCompileInputs.cache
+C:\CSharp\terceiroDesafio\obj\Debug\net9.0\terceiroDesafio.dll
+C:\CSharp\terceiroDesafio\obj\Debug\net9.0\refint\terceiroDesafio.dll
+C:\CSharp\terceiroDesafio\obj\Debug\net9.0\terceiroDesafio.pdb
+C:\CSharp\terceiroDesafio\obj\Debug\net9.0\terceiroDesafio.genruntimeconfig.cache
+C:\CSharp\terceiroDesafio\obj\Debug\net9.0\ref\terceiroDesafio.dll

@@ -1,0 +1,14 @@
+C:\CSharp\segundoDesafio\bin\Debug\net9.0\segundoDesafio.exe
+C:\CSharp\segundoDesafio\bin\Debug\net9.0\segundoDesafio.deps.json
+C:\CSharp\segundoDesafio\bin\Debug\net9.0\segundoDesafio.runtimeconfig.json
+C:\CSharp\segundoDesafio\bin\Debug\net9.0\segundoDesafio.dll
+C:\CSharp\segundoDesafio\bin\Debug\net9.0\segundoDesafio.pdb
+C:\CSharp\segundoDesafio\obj\Debug\net9.0\segundoDesafio.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\segundoDesafio\obj\Debug\net9.0\segundoDesafio.AssemblyInfoInputs.cache
+C:\CSharp\segundoDesafio\obj\Debug\net9.0\segundoDesafio.AssemblyInfo.cs
+C:\CSharp\segundoDesafio\obj\Debug\net9.0\segundoDesafio.csproj.CoreCompileInputs.cache
+C:\CSharp\segundoDesafio\obj\Debug\net9.0\segundoDesafio.dll
+C:\CSharp\segundoDesafio\obj\Debug\net9.0\refint\segundoDesafio.dll
+C:\CSharp\segundoDesafio\obj\Debug\net9.0\segundoDesafio.pdb
+C:\CSharp\segundoDesafio\obj\Debug\net9.0\segundoDesafio.genruntimeconfig.cache
+C:\CSharp\segundoDesafio\obj\Debug\net9.0\ref\segundoDesafio.dll

@@ -1,0 +1,14 @@
+c:\CSharp\primeiroDeasafio\bin\Debug\net9.0\primeiroDeasafio.exe
+c:\CSharp\primeiroDeasafio\bin\Debug\net9.0\primeiroDeasafio.deps.json
+c:\CSharp\primeiroDeasafio\bin\Debug\net9.0\primeiroDeasafio.runtimeconfig.json
+c:\CSharp\primeiroDeasafio\bin\Debug\net9.0\primeiroDeasafio.dll
+c:\CSharp\primeiroDeasafio\bin\Debug\net9.0\primeiroDeasafio.pdb
+c:\CSharp\primeiroDeasafio\obj\Debug\net9.0\primeiroDeasafio.GeneratedMSBuildEditorConfig.editorconfig
+c:\CSharp\primeiroDeasafio\obj\Debug\net9.0\primeiroDeasafio.AssemblyInfoInputs.cache
+c:\CSharp\primeiroDeasafio\obj\Debug\net9.0\primeiroDeasafio.AssemblyInfo.cs
+c:\CSharp\primeiroDeasafio\obj\Debug\net9.0\primeiroDeasafio.csproj.CoreCompileInputs.cache
+c:\CSharp\primeiroDeasafio\obj\Debug\net9.0\primeiroDeasafio.dll
+c:\CSharp\primeiroDeasafio\obj\Debug\net9.0\refint\primeiroDeasafio.dll
+c:\CSharp\primeiroDeasafio\obj\Debug\net9.0\primeiroDeasafio.pdb
+c:\CSharp\primeiroDeasafio\obj\Debug\net9.0\primeiroDeasafio.genruntimeconfig.cache
+c:\CSharp\primeiroDeasafio\obj\Debug\net9.0\ref\primeiroDeasafio.dll
